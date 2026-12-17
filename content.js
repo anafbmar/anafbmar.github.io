@@ -392,6 +392,12 @@ window.SITE = {
       place: "1º Seminário da Cátedra Sérgio Vieira de Mello, UFSC, Florianópolis"
     },
     {
+      date: "2026-05-14", role: "talk",
+      title: { en: "From the Classroom to the Studio: Integrating Podcasting into Assignments (workshop with M. Ahmed)", pt: "From the Classroom to the Studio: Integrating Podcasting into Assignments (oficina com M. Ahmed)", es: "From the Classroom to the Studio: Integrating Podcasting into Assignments (taller con M. Ahmed)" },
+      place: "TEACHx 2026, Northwestern University, Evanston",
+      url: "https://teachx2026.sched.com/event/2LDnb"
+    },
+    {
       date: "2025-10-14", role: "talk",
       title: { en: "Pedagogy Talk: UChicago Portuguese Podcast, letting students take the lead", pt: "Palestra pedagógica: UChicago Portuguese Podcast, os estudantes no comando", es: "Charla pedagógica: UChicago Portuguese Podcast, los estudiantes al mando" },
       place: "Chicago Language Center, University of Chicago",
