@@ -1,8 +1,29 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 
 <title>Ana Flávia Boeing Marcelino</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Language teacher and researcher: Portuguese, English and Spanish, task-based language teaching, and Portuguese as a third language.">
+<link rel="canonical" href="https://anafbmar.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231d3b2f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23f4f6f1'%3EAF%3C/text%3E%3C/svg%3E">
+<!-- Link preview when the site is shared -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Ana Flávia Boeing Marcelino">
+<meta property="og:title" content="Ana Flávia Boeing Marcelino · Language teacher and researcher">
+<meta property="og:description" content="MA student in Spanish Linguistics at the University of Illinois Urbana-Champaign. Portuguese, English and Spanish, task-based language teaching, and Portuguese as a third language.">
+<meta property="og:url" content="https://anafbmar.github.io/">
+<meta property="og:image" content="https://anafbmar.github.io/images/portrait.jpg">
+<meta property="og:image:alt" content="Portrait of Ana Flávia Boeing Marcelino">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary">
+<!-- Who this site is about, for search engines -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ana Flávia Boeing Marcelino","url":"https://anafbmar.github.io/","image":"https://anafbmar.github.io/images/portrait.jpg","jobTitle":"MA Student in Spanish Linguistics","affiliation":{"@type":"CollegeOrUniversity","name":"University of Illinois Urbana-Champaign"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Federal University of Santa Catarina"},"knowsLanguage":["pt","en","es"],"knowsAbout":["Task-Based Language Teaching","Instructed Second Language Acquisition","Brazilian Portuguese","Portuguese as a third language"],"sameAs":["https://orcid.org/0000-0002-7418-8312","http://lattes.cnpq.br/4928510630725341","https://spanport.illinois.edu/directory/profile/afb9"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
@@ -67,6 +88,11 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: bal
 .email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .copy-btn { font: 500 0.75rem var(--font-mono); color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; cursor: pointer; }
 .copy-btn:hover { color: var(--ink); border-color: var(--muted); }
+.quick { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick a { font-weight: 600; font-size: 0.9rem; text-decoration: none; padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
+.quick a.primary { background: var(--ink); color: var(--paper); }
+.quick a.secondary { border: 1px solid var(--ink); color: var(--ink); background: var(--surface); }
+.subview { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
 .ext-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .ext-links a { font-size: 0.88rem; text-decoration: none; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--surface); }
 .ext-links a:hover { border-color: var(--link); color: var(--link); }
@@ -186,7 +212,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   .shell { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 24px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
   .profile { position: static; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 14px 18px; align-items: center; }
   .profile .photo { width: 88px; border-width: 3px; }
-  .profile .facts, .profile .ext-links, .profile .lang { grid-column: 1 / -1; }
+  .profile .facts, .profile .quick, .profile .ext-links, .profile .lang { grid-column: 1 / -1; }
   .profile h1 { font-size: 1.3rem; }
   .nav-wrap { margin-bottom: 28px; }
 }
@@ -205,7 +231,8 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   @keyframes rise { from { transform: translateY(6px); } to { transform: none; } }
 }
 </style>
-
+</head>
+<body>
 
 <div class="shell">
   <aside class="profile" id="profile"></aside>
@@ -226,9 +253,11 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   var UI = {
     nav: {
       about:        { en: "About", pt: "Sobre", es: "Sobre mí" },
-      research:     { en: "Research & Projects", pt: "Pesquisa e projetos", es: "Investigación y proyectos" },
+      research:     { en: "Research & Publications", pt: "Pesquisa e publicações", es: "Investigación y publicaciones" },
+      projects:     { en: "Projects", pt: "Projetos", es: "Proyectos" },
       publications: { en: "Publications", pt: "Publicações", es: "Publicaciones" },
-      teaching:     { en: "Teaching", pt: "Ensino", es: "Docencia" },
+      teaching:     { en: "Teaching & Resources", pt: "Ensino e recursos", es: "Docencia y recursos" },
+      courses:      { en: "Teaching", pt: "Ensino", es: "Docencia" },
       events:       { en: "Talks & Events", pt: "Palestras e eventos", es: "Charlas y eventos" },
       resources:    { en: "Resources", pt: "Recursos", es: "Recursos" },
       cv:           { en: "CV", pt: "Currículo", es: "CV" },
@@ -263,6 +292,8 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     },
     resLede: { en: "Materials for teachers and students of Portuguese, first collected for the Leitorado Brasileiro at UChicago.", pt: "Materiais para professores e estudantes de português, reunidos inicialmente para o Leitorado Brasileiro na UChicago.", es: "Materiales para docentes y estudiantes de portugués, reunidos inicialmente para el Leitorado Brasileño en UChicago." },
     cvLede: { en: "Positions, education and service. Publications and courses are on their own pages.", pt: "Cargos, formação e atuação. Publicações e disciplinas estão em páginas próprias.", es: "Cargos, formación y servicio. Las publicaciones y los cursos están en sus propias páginas." },
+    cvShort: { en: "Download CV", pt: "Baixar currículo", es: "Descargar CV" },
+    bookShort: { en: "Book a time", pt: "Marcar horário", es: "Reservar cita" },
     cvPdf: { en: "Download CV (PDF)", pt: "Baixar currículo (PDF)", es: "Descargar CV (PDF)" },
     positions: { en: "Positions", pt: "Atuação profissional", es: "Experiencia profesional" },
     education: { en: "Education", pt: "Formação", es: "Formación" },
@@ -281,7 +312,9 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     footer: { en: "Last updated", pt: "Atualizado em", es: "Actualizado el" }
   };
 
-  var ORDER = ["about", "research", "publications", "teaching", "events", "resources", "cv", "work"];
+  var ORDER = ["about", "research", "teaching", "events", "cv", "work"];
+  /* Old links still work: they open the page that now holds that section. */
+  var MOVED = { publications: "research", resources: "teaching" };
   var LANGS = [["en", "EN", "English"], ["pt", "PT", "Português"], ["es", "ES", "Español"]];
   var lang = "en";
   try { var saved = localStorage.getItem("afbm-lang"); if (saved && /^(en|pt|es)$/.test(saved)) lang = saved; } catch (e) {}
@@ -289,7 +322,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   function t(o) { if (o == null) return ""; if (typeof o === "string") return o; return o[lang] || o.en || ""; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function ext(url, label) { return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + label + "</a>"; }
-  function current() { var h = (location.hash || "").slice(1); return ORDER.indexOf(h) >= 0 ? h : "about"; }
+  function current() { var h = (location.hash || "").slice(1); if (MOVED[h]) h = MOVED[h]; return ORDER.indexOf(h) >= 0 ? h : "about"; }
 
   var ICONS = {
     pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
@@ -307,6 +340,10 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     document.getElementById("profile").innerHTML =
       '<img class="photo" src="' + esc(p.photo) + '" alt="' + esc(p.name) + '">' +
       "<div><h1>" + esc(p.name) + '</h1><div class="role"><strong>' + esc(t(p.role)) + "</strong>" + esc(p.org) + "</div></div>" +
+      '<div class="quick">' +
+        (p.cv ? '<a class="primary" href="' + esc(p.cv) + '" target="_blank" rel="noopener">' + esc(t(UI.cvShort)) + "</a>" : "") +
+        (p.booking ? '<a class="secondary" href="' + esc(p.booking) + '" target="_blank" rel="noopener">' + esc(t(UI.bookShort)) + " ↗</a>" : '<a class="secondary" href="mailto:' + esc(p.email) + '">' + esc(t(UI.contact)) + "</a>") +
+      "</div>" +
       '<ul class="facts">' +
         "<li>" + ICONS.pin + "<span>" + esc(p.place) + "</span></li>" +
         "<li>" + ICONS.mail + '<span class="email-row"><a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a><button type="button" class="copy-btn" id="copy-email">' + t(UI.copy) + "</button></span></li>" +
@@ -344,7 +381,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   };
 
   V.research = function () {
-    return head(t(UI.nav.research), t(UI.researchLede)) + "<section>" + S.projects.map(function (pr) {
+    return head(t(UI.nav.projects), t(UI.researchLede)) + "<section>" + S.projects.map(function (pr) {
       var links = pr.links ? '<div class="linkrow">' + pr.links.map(function (l) { return ext(l.url, esc(t(l.label)) + " ↗"); }).join("") + "</div>" : "";
       var eps = pr.episodes ? '<details class="episodes"><summary>' + esc(t(UI.episodes)) + "</summary><ol>" + pr.episodes.map(function (e) { return "<li><span>" + esc(e) + "</span></li>"; }).join("") + "</ol></details>" : "";
       var img = pr.image ? '<div class="pimg"><img src="' + esc(pr.image) + '" alt="" loading="lazy"></div>' : "";
@@ -383,7 +420,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   };
 
   V.teaching = function () {
-    return head(t(UI.nav.teaching), t(UI.teachLede)) +
+    return head(t(UI.nav.courses), t(UI.teachLede)) +
       '<section><h3 class="section">' + esc(t(UI.approach)) + '</h3><blockquote class="statement">' + esc(t(S.teachingStatement)) + "</blockquote></section>" +
       S.teaching.map(function (g) {
         return '<section><h3 class="section">' + esc(t(g.group)) + '</h3><ul class="courses">' + g.courses.map(function (c) {
@@ -447,6 +484,11 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
       "</div>";
   };
 
+  /* Combined pages: projects with publications, teaching with resources */
+  var projectsView = V.research, coursesView = V.teaching;
+  V.research = function () { return projectsView() + '<div class="subview" id="publications">' + V.publications() + "</div>"; };
+  V.teaching = function () { return coursesView() + '<div class="subview" id="resources">' + V.resources() + "</div>"; };
+
   /* ---------- Render ---------- */
   function render(scroll) {
     document.documentElement.lang = lang;
@@ -457,6 +499,8 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     document.getElementById("footer").textContent = "© " + new Date().getFullYear() + " " + S.person.name;
     document.title = (v === "about" ? "" : t(UI.nav[v]) + " · ") + S.person.name;
     if (scroll && window.innerWidth <= 860) document.querySelector(".nav-wrap").scrollIntoView({ block: "start" });
+    var h = (location.hash || "").slice(1);
+    if (MOVED[h]) { var sec = document.getElementById(h); if (sec && sec.scrollIntoView) sec.scrollIntoView({ block: "start" }); }
     var active = document.querySelector('nav.tabs a[aria-current="page"]');
     if (active && active.scrollIntoView) active.scrollIntoView({ block: "nearest", inline: "center" });
   }
