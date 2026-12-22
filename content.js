@@ -357,7 +357,7 @@ window.SITE = {
      type: "youtube" (give the video id) or "spotify" (give the episode id) */
   media: [
     { type: "youtube", id: "cMhllxyxAUU", start: 7942, title: "Português para negócios a partir do mundo real: o que a análise de domínio revela sobre as competências exigidas em contextos profissionais lusófonos", source: "6º Conecta Leitores", year: "2026" },
-    { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast", year: "2025", thumb: "https://image-cdn-fa.spotifycdn.com/image/ab6772ab000015be7063fcc25d71c5d59a3c676b" },
+    { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast", year: "2025", thumb: "https://i.scdn.co/image/ab6772ab000015be7063fcc25d71c5d59a3c676b" },
     { type: "youtube", id: "2yfOFMQVluU", title: "Análise de domínio e o ensino de Português para Fins Específicos em universidades estadunidenses", source: "Conecta Leitores", year: "2024" },
     { type: "youtube", id: "P2aht-wulj4", title: "Desatando os nós burocráticos do estabelecimento do primeiro Leitorado na Universidade de Chicago", source: "Conecta Leitores", year: "2023" },
     { type: "youtube", id: "9nAII4yte1I", title: "Minuto da Língua Portuguesa, episódio 6: Clarice Lispector", source: "Consulado-Geral do Brasil em Chicago", year: "2023" },
