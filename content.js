@@ -356,6 +356,7 @@ window.SITE = {
   /* ---------------- Videos and interviews (Talks & Media page) ----------------
      type: "youtube" (give the video id) or "spotify" (give the episode id) */
   media: [
+    { type: "youtube", id: "cMhllxyxAUU", start: 7942, title: "Português para negócios a partir do mundo real: o que a análise de domínio revela sobre as competências exigidas em contextos profissionais lusófonos", source: "6º Conecta Leitores", year: "2026" },
     { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast", year: "2025" },
     { type: "youtube", id: "2yfOFMQVluU", title: "Análise de domínio e o ensino de Português para Fins Específicos em universidades estadunidenses", source: "Conecta Leitores", year: "2024" },
     { type: "youtube", id: "P2aht-wulj4", title: "Desatando os nós burocráticos do estabelecimento do primeiro Leitorado na Universidade de Chicago", source: "Conecta Leitores", year: "2023" },
@@ -374,7 +375,8 @@ window.SITE = {
     {
       date: "2026-12-01", role: "talk",
       title: { en: "Português para negócios a partir do mundo real: o que a análise de domínio revela sobre as competências exigidas em contextos profissionais lusófonos" },
-      place: "6º Conecta Leitores, online"
+      place: "6º Conecta Leitores, online",
+      url: "https://www.youtube.com/watch?v=cMhllxyxAUU&t=7942s"
     },
     {
       date: "2025-11-21", role: "talk",

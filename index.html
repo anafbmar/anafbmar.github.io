@@ -556,7 +556,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
       if (m.type === "spotify") {
         return '<div class="media-wide"><iframe src="https://open.spotify.com/embed/episode/' + esc(m.id) + '" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="' + esc(m.title) + '"></iframe></div>';
       }
-      return '<a class="media-card" href="https://www.youtube.com/watch?v=' + esc(m.id) + '" target="_blank" rel="noopener" title="' + esc(t(UI.watch)) + '">' +
+      return '<a class="media-card" href="https://www.youtube.com/watch?v=' + esc(m.id) + (m.start ? "&amp;t=" + Number(m.start) + "s" : "") + '" target="_blank" rel="noopener" title="' + esc(t(UI.watch)) + '">' +
         '<div class="media-thumb"><img src="https://i.ytimg.com/vi/' + esc(m.id) + '/hqdefault.jpg" alt="" loading="lazy"><div class="playmark"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>' +
         "<strong>" + esc(m.title) + '</strong><span class="sub">' + esc(m.source) + (m.year ? " · " + esc(m.year) : "") + " · YouTube ↗</span>" + (m.note ? '<span class="note">' + esc(t(m.note)) + "</span>" : "") + "</a>";
     }).join("") + "</div>";
