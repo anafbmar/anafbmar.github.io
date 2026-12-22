@@ -556,7 +556,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     return head(t(UI.media), t(UI.mediaLede)) + '<div class="media-grid">' + items.map(function (m) {
       if (m.type === "spotify") {
         return '<a class="media-card" href="https://open.spotify.com/episode/' + esc(m.id) + '" target="_blank" rel="noopener">' +
-          '<div class="media-thumb"><img src="' + esc(m.thumb) + '" alt="" loading="lazy"><div class="playmark"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>' +
+          '<div class="media-thumb"><img src="' + esc(m.thumb) + '" alt="" loading="lazy" referrerpolicy="no-referrer"><div class="playmark"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div></div>' +
           "<strong>" + esc(m.title) + '</strong><span class="sub">' + esc(m.source) + (m.year ? " · " + esc(m.year) : "") + " · Spotify ↗</span></a>";
       }
       return '<a class="media-card" href="https://www.youtube.com/watch?v=' + esc(m.id) + (m.start ? "&amp;t=" + Number(m.start) + "s" : "") + '" target="_blank" rel="noopener" title="' + esc(t(UI.watch)) + '">' +
