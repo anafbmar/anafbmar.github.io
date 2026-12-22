@@ -92,6 +92,24 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: bal
 .quick a { font-weight: 600; font-size: 0.9rem; text-decoration: none; padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
 .quick a.primary { background: var(--ink); color: var(--paper); }
 .quick a.secondary { border: 1px solid var(--ink); color: var(--ink); background: var(--surface); }
+.fabs { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; align-items: flex-end; gap: 10px; z-index: 30; }
+.fab { display: inline-flex; align-items: center; gap: 8px; font: 600 0.92rem var(--font-body); border: 0; border-radius: 999px; padding: 11px 18px 11px 14px; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.18); background: var(--ink); color: var(--paper); }
+.fab.alt { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.fab svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.32); z-index: 40; }
+.panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(460px, 100%); background: var(--paper); border-left: 1px solid var(--line); box-shadow: -12px 0 32px rgba(0,0,0,.16); z-index: 50; display: flex; flex-direction: column; transform: translateX(105%); transition: transform .25s ease; }
+.panel.open { transform: none; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px; border-bottom: 1px solid var(--line); }
+.panel-head h2 { font-size: 1.25rem; margin: 0; }
+.panel-close { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; width: 36px; height: 36px; font-size: 1.2rem; cursor: pointer; color: var(--ink); }
+.panel-body { padding: 18px 20px 28px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; }
+.panel-body p { margin: 0; }
+.panel-body iframe { width: 100%; border: 0; border-radius: 12px; background: var(--surface); }
+.book-top { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 16px; align-items: start; }
+.book-top img { border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.panel-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.inline-btn { font: 600 0.95rem var(--font-body); color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) { .fab span { display: none; } .fab { padding: 12px; } footer { margin-bottom: 120px; } }
 .subview { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
 .ext-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .ext-links a { font-size: 0.88rem; text-decoration: none; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--surface); }
@@ -246,6 +264,13 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   </div>
 </div>
 
+<div class="fabs" id="fabs"></div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" aria-hidden="true">
+  <div class="panel-head"><h2 id="panel-title"></h2><button type="button" class="panel-close" id="panel-close" aria-label="Close">×</button></div>
+  <div class="panel-body" id="panel-body"></div>
+</aside>
+
 <script src="content.js"></script>
 <script>
 (function () {
@@ -285,7 +310,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     },
     highlight: { en: "Highlight", pt: "Destaque", es: "Destacado" },
     view: { en: "View", pt: "Ver", es: "Ver" },
-    teachLede: { en: "Courses I have taught, from first-year Portuguese to content courses taught in Portuguese.", pt: "Disciplinas que ministrei, do português básico a disciplinas de conteúdo em português.", es: "Cursos que he impartido, desde portugués inicial hasta cursos de contenido en portugués." },
+    teachLede: { en: "Courses I have taught or worked on as a teaching assistant, from first-year Portuguese to content courses taught in Portuguese.", pt: "Disciplinas que ministrei ou em que fui assistente de ensino, do português básico a disciplinas de conteúdo em português.", es: "Cursos que he impartido o en los que fui asistente de docencia, desde portugués inicial hasta cursos de contenido en portugués." },
     approach: { en: "How I teach", pt: "Como eu ensino", es: "Cómo enseño" },
     eventsLede: { en: "Talks I have given, events I organized and conferences I attended.", pt: "Palestras que dei, eventos que organizei e congressos de que participei.", es: "Charlas que he dado, eventos que organicé y congresos a los que asistí." },
     roles: {
@@ -306,6 +331,14 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     noStudies: { en: "No studies are recruiting right now. Write to me if you would like to hear about the next one.", pt: "Não há estudos recrutando no momento. Escreva para mim se quiser saber do próximo.", es: "No hay estudios reclutando en este momento. Escríbeme si quieres enterarte del próximo." },
     who: { en: "Who can take part", pt: "Quem pode participar", es: "Quién puede participar" },
     time: { en: "Time", pt: "Duração", es: "Duración" },
+    listen: { en: "Listen to the podcast", pt: "Ouça o podcast", es: "Escucha el pódcast" },
+    bookBtn: { en: "Preview my book", pt: "Veja meu livro", es: "Mira mi libro" },
+    previewBook: { en: "Preview", pt: "Prévia", es: "Vista previa" },
+    playHere: { en: "Play here", pt: "Ouvir aqui", es: "Escuchar aquí" },
+    download: { en: "Download the free e-book (PDF)", pt: "Baixar o e-book gratuito (PDF)", es: "Descargar el e-book gratuito (PDF)" },
+    publisher: { en: "Publisher's page", pt: "Página da editora", es: "Página de la editorial" },
+    openSpotify: { en: "Open in Spotify", pt: "Abrir no Spotify", es: "Abrir en Spotify" },
+    close: { en: "Close", pt: "Fechar", es: "Cerrar" },
     signup: { en: "Sign up", pt: "Inscrever-se", es: "Inscribirse" },
     comp: { en: "Compensation", pt: "Compensação", es: "Compensación" },
     howTo: { en: "How to take part", pt: "Como participar", es: "Cómo participar" },
@@ -387,7 +420,8 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
 
   V.research = function () {
     return head(t(UI.nav.projects), t(UI.researchLede)) + "<section>" + S.projects.map(function (pr) {
-      var links = pr.links ? '<div class="linkrow">' + pr.links.map(function (l) { return ext(l.url, esc(t(l.label)) + " ↗"); }).join("") + "</div>" : "";
+      var play = pr.panel ? '<button type="button" class="inline-btn" data-panel="' + pr.panel + '">▶ ' + esc(t(UI.playHere)) + "</button>" : "";
+      var links = (pr.links || play) ? '<div class="linkrow">' + play + (pr.links || []).map(function (l) { return ext(l.url, esc(t(l.label)) + " ↗"); }).join("") + "</div>" : "";
       var eps = pr.episodes ? '<details class="episodes"><summary>' + esc(t(UI.episodes)) + "</summary><ol>" + pr.episodes.map(function (e) { return "<li><span>" + esc(e) + "</span></li>"; }).join("") + "</ol></details>" : "";
       var img = pr.image ? '<div class="pimg"><img src="' + esc(pr.image) + '" alt="" loading="lazy"></div>' : "";
       var meta = [pr.years, pr.where].filter(Boolean).join(" · ");
@@ -414,6 +448,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
       if (p.doi) links.push(ext("https://doi.org/" + p.doi, "doi:" + esc(p.doi)));
       if (p.url) links.push(ext(p.url, esc(t(UI.view)) + " ↗"));
       if (p.pdf) links.push(ext(p.pdf, "PDF"));
+      if (p.preview) links.push('<button type="button" class="inline-btn" data-panel="' + esc(p.preview) + '">' + esc(t(UI.previewBook)) + "</button>");
       out += '<li class="pub' + (p.highlight ? " hl" : "") + '"><span class="ptitle">' + esc(p.title) +
         (p.highlight ? '<span class="star">★ ' + esc(t(UI.highlight)) + "</span>" : "") + "</span>" +
         '<div class="pauth">' + authors + "</div>" +
@@ -501,10 +536,55 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   V.research = function () { return projectsView() + '<div class="subview" id="publications">' + V.publications() + "</div>"; };
   V.teaching = function () { return coursesView() + '<div class="subview" id="resources">' + V.resources() + "</div>"; };
 
+  /* ---------- Side panels ---------- */
+  var ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  var ICON_BOOK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H5zM19 4h-3a2 2 0 0 0-1 .3V20a2 2 0 0 1 2-2h2z"/></svg>';
+  var openPanelKey = null, lastFocus = null, renderedKey = null, renderedLang = null;
+  function renderFabs() {
+    var P = S.panels || {};
+    document.getElementById("fabs").innerHTML =
+      (P.book ? '<button type="button" class="fab alt" data-panel="book" aria-label="' + esc(t(UI.bookBtn)) + '">' + ICON_BOOK + "<span>" + esc(t(UI.bookBtn)) + "</span></button>" : "") +
+      (P.podcast ? '<button type="button" class="fab" data-panel="podcast" aria-label="' + esc(t(UI.listen)) + '">' + ICON_PLAY + "<span>" + esc(t(UI.listen)) + "</span></button>" : "");
+  }
+  function panelHTML(key) {
+    var d = S.panels[key];
+    if (key === "podcast") {
+      return "<p>" + esc(t(d.text)) + "</p>" +
+        '<iframe src="' + esc(d.embed) + '" height="420" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="' + esc(t(d.title)) + '"></iframe>' +
+        '<div class="panel-links">' + ext(d.link, esc(t(UI.openSpotify)) + " ↗") + "</div>";
+    }
+    var viewer = "https://docs.google.com/viewer?embedded=true&url=" + encodeURIComponent(d.pdf);
+    return '<div class="book-top"><img src="' + esc(d.cover) + '" alt="' + esc(t(d.title)) + '"><p>' + esc(t(d.text)) + "</p></div>" +
+      '<iframe src="' + esc(viewer) + '" height="560" loading="lazy" title="' + esc(t(d.title)) + '"></iframe>' +
+      '<div class="panel-links">' + ext(d.pdf, esc(t(UI.download)) + " ↗") + ext(d.page, esc(t(UI.publisher)) + " ↗") + "</div>";
+  }
+  function openPanel(key) {
+    if (!S.panels || !S.panels[key]) return;
+    lastFocus = document.activeElement; openPanelKey = key;
+    document.getElementById("panel-title").textContent = t(S.panels[key].title);
+    if (renderedKey !== key || renderedLang !== lang) { document.getElementById("panel-body").innerHTML = panelHTML(key); renderedKey = key; renderedLang = lang; }
+    document.getElementById("panel-close").setAttribute("aria-label", t(UI.close));
+    var pn = document.getElementById("panel");
+    pn.classList.add("open"); pn.setAttribute("aria-hidden", "false");
+    document.getElementById("scrim").hidden = false;
+    document.getElementById("panel-close").focus();
+  }
+  function closePanel() {
+    var pn = document.getElementById("panel");
+    pn.classList.remove("open"); pn.setAttribute("aria-hidden", "true");
+    document.getElementById("scrim").hidden = true;
+    /* the panel's content stays, so a podcast keeps playing while you browse */
+    openPanelKey = null;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById("scrim").addEventListener("click", closePanel);
+  document.getElementById("panel-close").addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && openPanelKey) closePanel(); });
+
   /* ---------- Render ---------- */
   function render(scroll) {
     document.documentElement.lang = lang;
-    renderProfile(); renderTabs();
+    renderProfile(); renderTabs(); renderFabs();
     var v = current();
     var el = document.getElementById("view");
     el.innerHTML = '<div class="view" data-view="' + v + '">' + V[v]() + "</div>";
@@ -520,6 +600,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   document.addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;
+    if (b.dataset.panel) { openPanel(b.dataset.panel); return; }
     if (b.dataset.lang) {
       lang = b.dataset.lang;
       try { localStorage.setItem("afbm-lang", lang); } catch (err) {}

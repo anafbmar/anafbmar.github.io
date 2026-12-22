@@ -44,22 +44,39 @@ window.SITE = {
     es: "Enseñar lenguas mediante tareas"
   },
 
+  /* ---------------- Side panels: podcast player and book preview ---------------- */
+  panels: {
+    podcast: {
+      title: { en: "UChicago Portuguese Podcast", pt: "UChicago Portuguese Podcast", es: "UChicago Portuguese Podcast" },
+      text: { en: "Stories, voices and accents from Hyde Park and beyond. Press play to listen here.", pt: "Histórias, vozes e sotaques de Hyde Park e além. Aperte o play para ouvir aqui.", es: "Historias, voces y acentos de Hyde Park y más allá. Pulsa play para escuchar aquí." },
+      embed: "https://open.spotify.com/embed/show/2Wl6AiujkenZTa6J87qjBM",
+      link: "https://open.spotify.com/show/2Wl6AiujkenZTa6J87qjBM"
+    },
+    book: {
+      title: { en: "A Cara do Brasil", pt: "A Cara do Brasil", es: "A Cara do Brasil" },
+      text: { en: "An intermediate Portuguese textbook I wrote with Naiara Sales Araújo and Monica Panigassi Vicentini (EDUFMA, 2023). It is free to download.", pt: "Livro didático de português para estrangeiros, nível intermediário, que escrevi com Naiara Sales Araújo e Monica Panigassi Vicentini (EDUFMA, 2023). O download é gratuito.", es: "Un libro de texto de portugués de nivel intermedio que escribí con Naiara Sales Araújo y Monica Panigassi Vicentini (EDUFMA, 2023). Se puede descargar gratis." },
+      cover: "https://edufma.ufma.br/wp-content/uploads/2026/05/capa-10-5.png",
+      pdf: "https://edufma.ufma.br/wp-content/uploads/woocommerce_uploads/2023/04/A-Cara-do-Brasil-1.pdf",
+      page: "https://www.edufma.ufma.br/index.php/produto/a-cara-do-brasil-portugues-para-estrangeiros/"
+    }
+  },
+
   /* ---------------- About ---------------- */
   about: {
     en: [
       "I am a Brazilian language teacher and researcher, currently an MA student in Spanish Linguistics at the University of Illinois Urbana-Champaign, where I work as a teaching and research assistant.",
       "I have taught Portuguese and English since 2014. My research looks at instructed second language acquisition, Brazilian Portuguese, Portuguese as a third language, and task-based language teaching (TBLT). As a classroom researcher, I care about the link between theory and practice, so that learning happens through meaningful use of the language. Cultural and extracurricular activities are always part of how I teach.",
-      "From 2022 to 2026 I was a Visiting Research Associate and the Brazilian Leitora at the University of Chicago, where I taught eleven Portuguese courses, coordinated a domain analysis of language needs in global business, and created a student podcast with Chicago's Brazilian community."
+      "From 2022 to 2026 I was a Visiting Research Associate and the Brazilian Leitora at the University of Chicago. There I led the Portuguese branch of a domain analysis for global business communication, organized cultural events, served as a teaching assistant in Portuguese courses, and created a student podcast with Chicago's Brazilian community."
     ],
     pt: [
       "Sou professora e pesquisadora brasileira de línguas. Atualmente faço mestrado em Linguística Hispânica na University of Illinois Urbana-Champaign, onde atuo como assistente de ensino e de pesquisa.",
       "Ensino português e inglês desde 2014. Minha pesquisa trata de aquisição de segunda língua em contexto instrucional, português brasileiro, português como terceira língua e ensino de línguas por tarefas (TBLT). Como pesquisadora de sala de aula, valorizo a conexão entre teoria e prática, para que a aprendizagem aconteça pelo uso significativo da língua. Atividades culturais e extracurriculares estão sempre presentes na minha prática.",
-      "De 2022 a 2026 fui Pesquisadora Visitante Associada e Leitora brasileira na University of Chicago, onde ministrei onze disciplinas de português, coordenei uma análise de domínio sobre as necessidades linguísticas no mundo dos negócios e criei um podcast com estudantes e a comunidade brasileira de Chicago."
+      "De 2022 a 2026 fui Pesquisadora Visitante Associada e Leitora brasileira na University of Chicago. Lá coordenei a parte de português de uma análise de domínio sobre comunicação empresarial global, organizei eventos culturais, atuei como assistente de ensino em disciplinas de português e criei um podcast com estudantes e a comunidade brasileira de Chicago."
     ],
     es: [
       "Soy profesora e investigadora brasileña de lenguas. Actualmente soy estudiante de maestría en Lingüística Hispánica en la University of Illinois Urbana-Champaign, donde trabajo como asistente de docencia e investigación.",
       "Enseño portugués e inglés desde 2014. Mi investigación se centra en la adquisición de segundas lenguas en contexto instruccional, el portugués brasileño, el portugués como tercera lengua y la enseñanza de lenguas mediante tareas (TBLT). Como investigadora de aula, valoro la conexión entre teoría y práctica, para que el aprendizaje ocurra a través del uso significativo de la lengua. Las actividades culturales y extracurriculares siempre forman parte de mi práctica.",
-      "De 2022 a 2026 fui Investigadora Visitante Asociada y Lectora brasileña en la University of Chicago, donde impartí once cursos de portugués, coordiné un análisis de dominio sobre las necesidades lingüísticas en los negocios globales y creé un pódcast con estudiantes y la comunidad brasileña de Chicago."
+      "De 2022 a 2026 fui Investigadora Visitante Asociada y Lectora brasileña en la University of Chicago. Allí dirigí la parte de portugués de un análisis de dominio sobre comunicación empresarial global, organicé eventos culturales, fui asistente de docencia en cursos de portugués y creé un pódcast con estudiantes y la comunidad brasileña de Chicago."
     ]
   },
 
@@ -141,6 +158,7 @@ window.SITE = {
       years: "2025",
       where: "University of Chicago",
       image: "images/podcast-cover.jpg",
+      panel: "podcast",
       title: { en: "UChicago Portuguese Podcast", pt: "UChicago Portuguese Podcast", es: "UChicago Portuguese Podcast" },
       summary: {
         en: "Stories, voices and accents from Hyde Park and beyond. Students in the Portuguese program interviewed members of Chicago's Brazilian and Lusophone community over 12 episodes, planned and recorded as part of their coursework.",
@@ -208,7 +226,10 @@ window.SITE = {
         en: "Workshops and cultural activities for the Portuguese program, an interview with the writer Felipe Franco Munhoz with CLAS and the Brazilian Consulate in Chicago, and \"UChicago no Consulado\" for the Minuto da Língua Portuguesa series.",
         pt: "Oficinas e atividades culturais para o programa de português, uma entrevista com o escritor Felipe Franco Munhoz com o CLAS e o Consulado do Brasil em Chicago, e o \"UChicago no Consulado\" para a série Minuto da Língua Portuguesa.",
         es: "Talleres y actividades culturales para el programa de portugués, una entrevista con el escritor Felipe Franco Munhoz con CLAS y el Consulado de Brasil en Chicago, y \"UChicago no Consulado\" para la serie Minuto da Língua Portuguesa."
-      }
+      },
+      links: [
+        { label: { en: "Leitorado Chicago on Instagram (@leitoradochicago)", pt: "Leitorado Chicago no Instagram (@leitoradochicago)", es: "Leitorado Chicago en Instagram (@leitoradochicago)" }, url: "https://www.instagram.com/leitoradochicago/" }
+      ]
     }
   ],
 
@@ -227,8 +248,9 @@ window.SITE = {
       year: 2023, type: "book", highlight: true,
       authors: "Araújo, N. S., Vicentini, M. P., & Marcelino, A. F. B.",
       title: "A Cara do Brasil: Português para estrangeiros",
-      venue: "EDUFMA", details: "São Luís. E-book.",
-      url: "https://www.edufma.ufma.br/index.php/produto/a-cara-do-brasil-portugues-para-estrangeiros/"
+      venue: "EDUFMA", details: "São Luís. E-book, 102 pages. Free download.",
+      url: "https://www.edufma.ufma.br/index.php/produto/a-cara-do-brasil-portugues-para-estrangeiros/",
+      preview: "book"
     },
     {
       year: 2023, type: "article", highlight: true,
@@ -284,7 +306,7 @@ window.SITE = {
   /* ---------------- Teaching ---------------- */
   teaching: [
     {
-      group: { en: "University of Chicago · Portuguese courses", pt: "University of Chicago · Disciplinas de português", es: "University of Chicago · Cursos de portugués" },
+      group: { en: "University of Chicago · Portuguese courses (teaching assistant)", pt: "University of Chicago · Disciplinas de português (assistente de ensino)", es: "University of Chicago · Cursos de portugués (asistente de docencia)" },
       courses: [
         { code: "PORT 101", title: "Elementary Portuguese I", years: "2022–2025" },
         { code: "PORT 102", title: "Elementary Portuguese II", years: "2023–2025" },
@@ -547,16 +569,16 @@ window.SITE = {
         es: "Adultos de 18 años o más que llegaron de Brasil a Estados Unidos de adultos y viven aquí desde hace unos 10 años o más, o que crecieron hablando portugués en casa en Estados Unidos"
       },
       time: {
-        en: "A short online questionnaire (about 10 minutes), then an in-person session with a few language tasks",
-        pt: "Um questionário online curto (cerca de 10 minutos) e depois uma sessão presencial com algumas tarefas de língua",
-        es: "Un cuestionario en línea breve (unos 10 minutos) y luego una sesión presencial con algunas tareas de lengua"
+        en: "A short online questionnaire (about 10 minutes), then a session of about 2 hours with a few language tasks",
+        pt: "Um questionário online curto (cerca de 10 minutos) e depois uma sessão de cerca de 2 horas com algumas tarefas de língua",
+        es: "Un cuestionario en línea breve (unos 10 minutos) y luego una sesión de unas 2 horas con algunas tareas de lengua"
       },
       comp: { en: "$20 when you complete all tasks", pt: "US$ 20 ao concluir todas as tarefas", es: "20 dólares al completar todas las tareas" },
       steps: [
         { label: { en: "Read and sign the consent form", pt: "Leia e assine o termo de consentimento", es: "Lee y firma el formulario de consentimiento" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8RDHgUfK2vCN8" },
         { label: { en: "Fill out the language background questionnaire (about 10 minutes)", pt: "Responda ao questionário sobre seu histórico linguístico (cerca de 10 minutos)", es: "Completa el cuestionario sobre tu historial lingüístico (unos 10 minutos)" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8kXl6CYZAaalo" }
       ],
-      after: { en: "After that, we will get in touch to schedule the in-person session.", pt: "Depois disso, entraremos em contato para agendar a sessão presencial.", es: "Después, nos pondremos en contacto para programar la sesión presencial." }
+      after: { en: "After that, we will get in touch to schedule the session.", pt: "Depois disso, entraremos em contato para agendar a sessão.", es: "Después, nos pondremos en contacto para programar la sesión." }
     }
   ]
 };
