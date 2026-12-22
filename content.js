@@ -347,6 +347,17 @@ window.SITE = {
 
   /* ---------------- Talks & events ----------------
      role: "talk" | "organizer" | "attended"                */
+  /* ---------------- Videos and interviews (Talks & Media page) ----------------
+     type: "youtube" (give the video id) or "spotify" (give the episode id) */
+  media: [
+    { type: "youtube", id: "m47jBw-WDQ4", title: "Live Consulado na sua Casa: Leitorado Guimarães Rosa, com Prof. Ana Flávia Boeing Marcelino", source: "Consulado-Geral do Brasil em Chicago" },
+    { type: "youtube", id: "P2aht-wulj4", title: "Desatando os nós burocráticos do estabelecimento do primeiro Leitorado na Universidade de Chicago", source: "Conecta Leitores" },
+    { type: "youtube", id: "2yfOFMQVluU", title: "Análise de domínio e o ensino de Português para Fins Específicos em universidades estadunidenses", source: "Conecta Leitores" },
+    { type: "youtube", id: "kxMTqWv3re8", title: "Minuto da Língua Portuguesa, episódio 4: Carolina de Jesus", source: "Consulado-Geral do Brasil em Chicago" },
+    { type: "youtube", id: "9nAII4yte1I", title: "Minuto da Língua Portuguesa, episódio 6: Clarice Lispector", source: "Consulado-Geral do Brasil em Chicago" },
+    { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast, Nov 2025" }
+  ],
+
   events: [
     {
       date: "2026-12-01", role: "talk",
