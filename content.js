@@ -27,7 +27,7 @@ window.SITE = {
     org: "University of Illinois Urbana-Champaign",
     place: "Urbana, IL, USA",
     email: "afb9@illinois.edu",
-    office: "SLCL, 707 S Mathews Ave, Urbana, IL 61801",
+    office: "SLCL, Room 4024, 707 S Mathews Ave, Urbana, IL 61801",
     booking: "https://bookings.cloud.microsoft/bookwithme/user/3293c28dae484f0694e0e55be496d528@illinois.edu/meetingtype/TAl1DnVCzEKqvJWdqY22qw2?anonymous&ismsaljsauthenabled&ep=mlink",
     photo: "images/portrait.jpg",
     cv: "files/cv-ana-flavia-boeing-marcelino.pdf",
