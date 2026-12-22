@@ -64,17 +64,17 @@ window.SITE = {
   /* ---------------- About ---------------- */
   about: {
     en: [
-      "I am a Brazilian language teacher and researcher, currently an MA student in Spanish Linguistics at the University of Illinois Urbana-Champaign, where I work as a teaching and research assistant.",
+      "I am a Brazilian language teacher and researcher, currently an MA student in Spanish Linguistics at the University of Illinois Urbana-Champaign, where I teach Intermediate Spanish as instructor of record and work as a research assistant.",
       "I have taught Portuguese and English since 2014. My research looks at instructed second language acquisition, Brazilian Portuguese, Portuguese as a third language, and task-based language teaching (TBLT). As a classroom researcher, I care about the link between theory and practice, so that learning happens through meaningful use of the language. Cultural and extracurricular activities are always part of how I teach.",
       "From 2022 to 2026 I was a Visiting Research Associate and the Brazilian Leitora at the University of Chicago. There I led the Portuguese branch of a domain analysis for global business communication, organized cultural events, served as a teaching assistant in Portuguese courses, and created a student podcast with Chicago's Brazilian community."
     ],
     pt: [
-      "Sou professora e pesquisadora brasileira de línguas. Atualmente faço mestrado em Linguística Hispânica na University of Illinois Urbana-Champaign, onde atuo como assistente de ensino e de pesquisa.",
+      "Sou professora e pesquisadora brasileira de línguas. Atualmente faço mestrado em Linguística Hispânica na University of Illinois Urbana-Champaign, onde dou aulas de espanhol intermediário como professora responsável e atuo como assistente de pesquisa.",
       "Ensino português e inglês desde 2014. Minha pesquisa trata de aquisição de segunda língua em contexto instrucional, português brasileiro, português como terceira língua e ensino de línguas por tarefas (TBLT). Como pesquisadora de sala de aula, valorizo a conexão entre teoria e prática, para que a aprendizagem aconteça pelo uso significativo da língua. Atividades culturais e extracurriculares estão sempre presentes na minha prática.",
       "De 2022 a 2026 fui Pesquisadora Visitante Associada e Leitora brasileira na University of Chicago. Lá coordenei a parte de português de uma análise de domínio sobre comunicação empresarial global, organizei eventos culturais, atuei como assistente de ensino em disciplinas de português e criei um podcast com estudantes e a comunidade brasileira de Chicago."
     ],
     es: [
-      "Soy profesora e investigadora brasileña de lenguas. Actualmente soy estudiante de maestría en Lingüística Hispánica en la University of Illinois Urbana-Champaign, donde trabajo como asistente de docencia e investigación.",
+      "Soy profesora e investigadora brasileña de lenguas. Actualmente soy estudiante de maestría en Lingüística Hispánica en la University of Illinois Urbana-Champaign, donde enseño español intermedio como instructora responsable y trabajo como asistente de investigación.",
       "Enseño portugués e inglés desde 2014. Mi investigación se centra en la adquisición de segundas lenguas en contexto instruccional, el portugués brasileño, el portugués como tercera lengua y la enseñanza de lenguas mediante tareas (TBLT). Como investigadora de aula, valoro la conexión entre teoría y práctica, para que el aprendizaje ocurra a través del uso significativo de la lengua. Las actividades culturales y extracurriculares siempre forman parte de mi práctica.",
       "De 2022 a 2026 fui Investigadora Visitante Asociada y Lectora brasileña en la University of Chicago. Allí dirigí la parte de portugués de un análisis de dominio sobre comunicación empresarial global, organicé eventos culturales, fui asistente de docencia en cursos de portugués y creé un pódcast con estudiantes y la comunidad brasileña de Chicago."
     ]
@@ -91,7 +91,7 @@ window.SITE = {
   positions: [
     {
       years: "2026–",
-      title: { en: "MA Student in Spanish Linguistics, Teaching Assistant and Research Assistant", pt: "Mestranda em Linguística Hispânica, assistente de ensino e de pesquisa", es: "Estudiante de maestría en Lingüística Hispánica, asistente de docencia e investigación" },
+      title: { en: "MA Student in Spanish Linguistics, Instructor of Record (SPAN 201) and Research Assistant", pt: "Mestranda em Linguística Hispânica, professora responsável (SPAN 201) e assistente de pesquisa", es: "Estudiante de maestría en Lingüística Hispánica, instructora responsable (SPAN 201) y asistente de investigación" },
       org: "Department of Spanish & Portuguese, University of Illinois Urbana-Champaign"
     },
     {
