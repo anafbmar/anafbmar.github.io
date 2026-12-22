@@ -350,12 +350,18 @@ window.SITE = {
   /* ---------------- Videos and interviews (Talks & Media page) ----------------
      type: "youtube" (give the video id) or "spotify" (give the episode id) */
   media: [
-    { type: "youtube", id: "m47jBw-WDQ4", title: "Live Consulado na sua Casa: Leitorado Guimarães Rosa, com Prof. Ana Flávia Boeing Marcelino", source: "Consulado-Geral do Brasil em Chicago" },
-    { type: "youtube", id: "P2aht-wulj4", title: "Desatando os nós burocráticos do estabelecimento do primeiro Leitorado na Universidade de Chicago", source: "Conecta Leitores" },
-    { type: "youtube", id: "2yfOFMQVluU", title: "Análise de domínio e o ensino de Português para Fins Específicos em universidades estadunidenses", source: "Conecta Leitores" },
-    { type: "youtube", id: "kxMTqWv3re8", title: "Minuto da Língua Portuguesa, episódio 4: Carolina de Jesus", source: "Consulado-Geral do Brasil em Chicago" },
-    { type: "youtube", id: "9nAII4yte1I", title: "Minuto da Língua Portuguesa, episódio 6: Clarice Lispector", source: "Consulado-Geral do Brasil em Chicago" },
-    { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast, Nov 2025" }
+    { type: "spotify", id: "6tfYv080DCY93qtJTfCZ9t", title: "Português para estrangeiros com Ana Flávia Boeing (T5 #47)", source: "Ô de Casa podcast", year: "2025" },
+    { type: "youtube", id: "2yfOFMQVluU", title: "Análise de domínio e o ensino de Português para Fins Específicos em universidades estadunidenses", source: "Conecta Leitores", year: "2024" },
+    { type: "youtube", id: "P2aht-wulj4", title: "Desatando os nós burocráticos do estabelecimento do primeiro Leitorado na Universidade de Chicago", source: "Conecta Leitores", year: "2023" },
+    { type: "youtube", id: "9nAII4yte1I", title: "Minuto da Língua Portuguesa, episódio 6: Clarice Lispector", source: "Consulado-Geral do Brasil em Chicago", year: "2023" },
+    { type: "youtube", id: "kxMTqWv3re8", title: "Minuto da Língua Portuguesa, episódio 4: Carolina de Jesus", source: "Consulado-Geral do Brasil em Chicago", year: "2023" },
+    { type: "youtube", id: "m47jBw-WDQ4", title: "Live Consulado na sua Casa: Leitorado Guimarães Rosa, com Prof. Ana Flávia Boeing Marcelino", source: "Consulado-Geral do Brasil em Chicago", year: "2022" },
+    { type: "youtube", id: "YoddYo7nGLs", title: "Vídeo Aula - Oficina PLAM 2020", source: "Ana Flávia Boeing Marcelino", year: "2020",
+      note: {
+        en: "Recorded while I was a master's student, teaching a section of a workshop for training teachers of Portuguese.",
+        pt: "Gravada quando eu era aluna de mestrado, ministrando uma parte de uma oficina de formação de professores de português.",
+        es: "Grabada cuando era estudiante de maestría, impartiendo una parte de un taller de formación de profesores de portugués."
+      } }
   ],
 
   events: [
@@ -580,16 +586,16 @@ window.SITE = {
         es: "Adultos de 18 años o más que llegaron de Brasil a Estados Unidos de adultos y viven aquí desde hace unos 10 años o más, o que crecieron hablando portugués en casa en Estados Unidos"
       },
       time: {
-        en: "A short online questionnaire (about 10 minutes), then a session of about 2 hours with a few language tasks",
-        pt: "Um questionário online curto (cerca de 10 minutos) e depois uma sessão de cerca de 2 horas com algumas tarefas de língua",
-        es: "Un cuestionario en línea breve (unos 10 minutos) y luego una sesión de unas 2 horas con algunas tareas de lengua"
+        en: "A short online questionnaire (about 10 minutes), then an online session of about 2 hours with a few language tasks",
+        pt: "Um questionário online curto (cerca de 10 minutos) e depois uma sessão online de cerca de 2 horas com algumas tarefas de língua",
+        es: "Un cuestionario en línea breve (unos 10 minutos) y luego una sesión en línea de unas 2 horas con algunas tareas de lengua"
       },
       comp: { en: "$20 when you complete all tasks", pt: "US$ 20 ao concluir todas as tarefas", es: "20 dólares al completar todas las tareas" },
       steps: [
         { label: { en: "Read and sign the consent form", pt: "Leia e assine o termo de consentimento", es: "Lee y firma el formulario de consentimiento" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8RDHgUfK2vCN8" },
         { label: { en: "Fill out the language background questionnaire (about 10 minutes)", pt: "Responda ao questionário sobre seu histórico linguístico (cerca de 10 minutos)", es: "Completa el cuestionario sobre tu historial lingüístico (unos 10 minutos)" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8kXl6CYZAaalo" }
       ],
-      after: { en: "After that, we will get in touch to schedule the session.", pt: "Depois disso, entraremos em contato para agendar a sessão.", es: "Después, nos pondremos en contacto para programar la sesión." }
+      after: { en: "After that, we will get in touch to schedule the online session.", pt: "Depois disso, entraremos em contato para agendar a sessão online.", es: "Después, nos pondremos en contacto para programar la sesión en línea." }
     }
   ]
 };
