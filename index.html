@@ -7,7 +7,7 @@
 <title>Ana Flávia Boeing Marcelino</title>
 <meta name="description" content="Language teacher and researcher: Portuguese, English and Spanish, task-based language teaching, and Portuguese as a third language.">
 <link rel="canonical" href="https://anafbmar.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231d3b2f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23f4f6f1'%3EAF%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230a4f73'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23f4f6f1'%3EAF%3C/text%3E%3C/svg%3E">
 <!-- Link preview when the site is shared -->
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Ana Flávia Boeing Marcelino">
@@ -30,15 +30,19 @@
 <style>
 /* Layout: profile column on the left (sticky on desktop, compact header on phones), one content view at a time on the right. */
 :root {
-  --paper: #f4f6f1;
+  --paper: #f1f7fb;
   --surface: #ffffff;
-  --ink: #16302b;
-  --muted: #5a6a64;
-  --line: #d9e0d8;
-  --link: #1d5b4d;
-  --accent: #e0a312;      /* ipê-amarelo */
-  --accent-soft: #fbefcc;
-  --accent-ink: #7a5200;
+  --ink: #0f2a3d;
+  --muted: #4f6779;
+  --line: #d3e2ec;
+  --link: #0a6c8f;
+  --accent: #ff7a59;      /* coral */
+  --accent-soft: #ffe5dc;
+  --accent-ink: #9a3418;
+  --band: #0a4f73; --band-ink: #ffffff; --band-btn-ink: #3a1206; --deco: #11a3a3;
+  --stripe: linear-gradient(90deg, #0a4f73 0 40%, #11a3a3 40% 70%, #ff7a59 70%);
+  --chip2-bg: #d8f1f1; --chip2-ink: #0b6f6f; --chip3-bg: #dcebf7; --chip3-ink: #0a4f73;
+  --title-grad: linear-gradient(90deg, #0a4f73, #11a3a3);
   --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
   --font-body: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -47,13 +51,19 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #111917; --surface: #18221f; --ink: #e6ece8; --muted: #9aaba4; --line: #2a3733;
-    --link: #82cdb9; --accent: #f0b93a; --accent-soft: #3a3016; --accent-ink: #f3cf7a; color-scheme: dark;
+    --paper: #0c1923; --surface: #132634; --ink: #e4eef5; --muted: #9db3c4; --line: #23394a;
+    --link: #6fc6e0; --accent: #ff8a6b; --accent-soft: #3a2219; --accent-ink: #ffb59e;
+    --band: #0e5f86; --band-ink: #ffffff; --band-btn-ink: #2a0d04; --deco: #2cc2c2;
+    --chip2-bg: #113636; --chip2-ink: #7fdada; --chip3-bg: #15304a; --chip3-ink: #9cc7ee;
+    --title-grad: linear-gradient(90deg, #6fc6e0, #2cc2c2); color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #111917; --surface: #18221f; --ink: #e6ece8; --muted: #9aaba4; --line: #2a3733;
-  --link: #82cdb9; --accent: #f0b93a; --accent-soft: #3a3016; --accent-ink: #f3cf7a; color-scheme: dark;
+  --paper: #0c1923; --surface: #132634; --ink: #e4eef5; --muted: #9db3c4; --line: #23394a;
+  --link: #6fc6e0; --accent: #ff8a6b; --accent-soft: #3a2219; --accent-ink: #ffb59e;
+  --band: #0e5f86; --band-ink: #ffffff; --band-btn-ink: #2a0d04; --deco: #2cc2c2;
+  --chip2-bg: #113636; --chip2-ink: #7fdada; --chip3-bg: #15304a; --chip3-ink: #9cc7ee;
+  --title-grad: linear-gradient(90deg, #6fc6e0, #2cc2c2); color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -284,6 +294,22 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   .view { animation: rise .35s ease-out both; }
   @keyframes rise { from { transform: translateY(6px); } to { transform: none; } }
 }
+
+/* Mar e céu style touches */
+h3.section { border-bottom: 0; position: relative; padding-bottom: 12px; }
+h3.section::after { content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; border-radius: 4px; background: var(--deco); }
+.profile .photo { box-shadow: 0 0 0 4px var(--accent), 0 0 0 8px var(--accent-soft); border-color: var(--surface); }
+.callout { background: var(--band); border: 0; color: var(--band-ink); }
+.callout h3, .callout p { color: var(--band-ink); }
+.callout p { opacity: .9; }
+.callout .btn { background: var(--accent); color: var(--band-btn-ink); border-color: var(--accent); }
+.media-card .media-thumb { border-radius: 14px; }
+body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: 6px; background: var(--stripe); z-index: 30; }
+.chips li:nth-child(4n+2) { background: var(--chip2-bg); color: var(--chip2-ink); }
+.chips li:nth-child(4n+3) { background: var(--chip3-bg); color: var(--chip3-ink); }
+.view-head h2 { background: var(--title-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gallery { background: var(--accent-soft); margin-left: -20px; margin-right: -20px; padding: 24px 20px; border-radius: 18px; }
+@media (max-width: 600px) { .gallery { margin-left: -12px; margin-right: -12px; padding: 20px 12px; } }
 </style>
 </head>
 <body>
