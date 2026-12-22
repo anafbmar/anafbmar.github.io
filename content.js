@@ -32,10 +32,10 @@ window.SITE = {
     photo: "images/portrait.jpg",
     cv: "files/cv-ana-flavia-boeing-marcelino.pdf",
     links: [
-      { label: "ORCID", url: "https://orcid.org/0000-0002-7418-8312" },
-      { label: "Lattes", url: "http://lattes.cnpq.br/4928510630725341" },
       { label: "Illinois profile", url: "https://spanport.illinois.edu/directory/profile/afb9" },
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/ana-fl%C3%A1via-boeing-marcelino-668b0216a/" }
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/ana-fl%C3%A1via-boeing-marcelino-668b0216a/" },
+      { label: "ORCID", url: "https://orcid.org/0000-0002-7418-8312" },
+      { label: "Lattes", url: "http://lattes.cnpq.br/4928510630725341" }
     ]
   },
 
