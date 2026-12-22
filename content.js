@@ -306,6 +306,12 @@ window.SITE = {
   /* ---------------- Teaching ---------------- */
   teaching: [
     {
+      group: { en: "University of Illinois Urbana-Champaign · Instructor of record", pt: "University of Illinois Urbana-Champaign · Professora responsável", es: "University of Illinois Urbana-Champaign · Instructora responsable" },
+      courses: [
+        { code: "SPAN 201", title: "Intermediate Spanish (Section X2)", years: "Fall 2026" }
+      ]
+    },
+    {
       group: { en: "University of Chicago · Portuguese courses (teaching assistant)", pt: "University of Chicago · Disciplinas de português (assistente de ensino)", es: "University of Chicago · Cursos de portugués (asistente de docencia)" },
       courses: [
         { code: "PORT 101", title: "Elementary Portuguese I", years: "2022–2025" },
