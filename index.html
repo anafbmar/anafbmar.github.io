@@ -203,6 +203,9 @@ blockquote.statement { margin: 0; padding: 18px 22px; background: var(--surface)
 .contact-card div { display: flex; flex-direction: column; gap: 4px; min-width: 0; overflow-wrap: anywhere; }
 .contact-card a { color: var(--paper); }
 .empty { padding: 18px 22px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); }
+.study p { margin: 0; }
+.study-steps { margin: 4px 0 0; padding-left: 22px; }
+.study-steps li { margin: 2px 0; }
 .study { padding: 18px 22px; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--accent-soft); display: flex; flex-direction: column; gap: 6px; }
 
 footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; max-width: 760px; }
@@ -304,6 +307,8 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     who: { en: "Who can take part", pt: "Quem pode participar", es: "Quién puede participar" },
     time: { en: "Time", pt: "Duração", es: "Duración" },
     signup: { en: "Sign up", pt: "Inscrever-se", es: "Inscribirse" },
+    comp: { en: "Compensation", pt: "Compensação", es: "Compensación" },
+    howTo: { en: "How to take part", pt: "Como participar", es: "Cómo participar" },
     contact: { en: "Email", pt: "E-mail", es: "Correo" },
     office: { en: "Office", pt: "Sala", es: "Oficina" },
     hours: { en: "Meet with me", pt: "Marque um horário", es: "Reserva una cita" },
@@ -470,7 +475,14 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
   V.work = function () {
     var p = S.person;
     var studies = S.studies && S.studies.length ? S.studies.map(function (s) {
-      return '<div class="study"><strong>' + esc(t(s.title)) + "</strong><div><b>" + esc(t(UI.who)) + ":</b> " + esc(t(s.who)) + "</div><div><b>" + esc(t(UI.time)) + ":</b> " + esc(t(s.time)) + "</div>" + (s.url ? "<div>" + ext(s.url, esc(t(UI.signup)) + " ↗") + "</div>" : "") + "</div>";
+      var steps = s.steps && s.steps.length ? "<div><b>" + esc(t(UI.howTo)) + ':</b><ol class="study-steps">' + s.steps.map(function (st) { return "<li>" + ext(st.url, esc(t(st.label)) + " ↗") + "</li>"; }).join("") + "</ol></div>" : "";
+      return '<div class="study"><strong>' + esc(t(s.title)) + "</strong>" +
+        (s.body ? "<p>" + esc(t(s.body)) + "</p>" : "") +
+        "<div><b>" + esc(t(UI.who)) + ":</b> " + esc(t(s.who)) + "</div>" +
+        "<div><b>" + esc(t(UI.time)) + ":</b> " + esc(t(s.time)) + "</div>" +
+        (s.comp ? "<div><b>" + esc(t(UI.comp)) + ":</b> " + esc(t(s.comp)) + "</div>" : "") +
+        steps + (s.after ? "<div>" + esc(t(s.after)) + "</div>" : "") +
+        (s.url ? "<div>" + ext(s.url, esc(t(UI.signup)) + " ↗") + "</div>" : "") + "</div>";
     }).join("") : '<div class="empty">' + esc(t(UI.noStudies)) + "</div>";
     return head(t(UI.nav.work), t(UI.workLede)) +
       '<div class="audiences">' + S.audiences.map(function (a) {

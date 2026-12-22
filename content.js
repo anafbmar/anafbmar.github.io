@@ -533,5 +533,30 @@ window.SITE = {
        url:   "https://forms.gle/..."   // sign-up form
      }
   */
-  studies: []
+  studies: [
+    {
+      title: { en: "Portuguese speakers in the United States", pt: "Falantes de português nos Estados Unidos", es: "Hablantes de portugués en Estados Unidos" },
+      body: {
+        en: "A study led by Prof. Silvina Montrul at the University of Illinois Urbana-Champaign, where I am a research assistant. We are studying Brazilians who moved to the US as adults and people who grew up speaking Portuguese at home in the US.",
+        pt: "Um estudo coordenado pela Profa. Silvina Montrul na University of Illinois Urbana-Champaign, onde sou assistente de pesquisa. Estudamos brasileiros que vieram para os Estados Unidos já adultos e pessoas que cresceram falando português em casa nos Estados Unidos.",
+        es: "Un estudio dirigido por la Prof. Silvina Montrul en la University of Illinois Urbana-Champaign, donde soy asistente de investigación. Estudiamos a brasileños que llegaron a Estados Unidos de adultos y a personas que crecieron hablando portugués en casa en Estados Unidos."
+      },
+      who: {
+        en: "Adults 18 or older who moved from Brazil to the US as adults and have lived here for about 10 years or more, or who grew up speaking Portuguese at home in the US",
+        pt: "Adultos com 18 anos ou mais que vieram do Brasil para os Estados Unidos já adultos e moram aqui há cerca de 10 anos ou mais, ou que cresceram falando português em casa nos Estados Unidos",
+        es: "Adultos de 18 años o más que llegaron de Brasil a Estados Unidos de adultos y viven aquí desde hace unos 10 años o más, o que crecieron hablando portugués en casa en Estados Unidos"
+      },
+      time: {
+        en: "A short online questionnaire (about 10 minutes), then an in-person session with a few language tasks",
+        pt: "Um questionário online curto (cerca de 10 minutos) e depois uma sessão presencial com algumas tarefas de língua",
+        es: "Un cuestionario en línea breve (unos 10 minutos) y luego una sesión presencial con algunas tareas de lengua"
+      },
+      comp: { en: "$20 when you complete all tasks", pt: "US$ 20 ao concluir todas as tarefas", es: "20 dólares al completar todas las tareas" },
+      steps: [
+        { label: { en: "Read and sign the consent form", pt: "Leia e assine o termo de consentimento", es: "Lee y firma el formulario de consentimiento" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8RDHgUfK2vCN8" },
+        { label: { en: "Fill out the language background questionnaire (about 10 minutes)", pt: "Responda ao questionário sobre seu histórico linguístico (cerca de 10 minutos)", es: "Completa el cuestionario sobre tu historial lingüístico (unos 10 minutos)" }, url: "https://illinois.qualtrics.com/jfe/form/SV_6Y8kXl6CYZAaalo" }
+      ],
+      after: { en: "After that, we will get in touch to schedule the in-person session.", pt: "Depois disso, entraremos em contato para agendar a sessão presencial.", es: "Después, nos pondremos en contacto para programar la sesión presencial." }
+    }
+  ]
 };
