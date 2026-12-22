@@ -550,7 +550,7 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line);
     var d = S.panels[key];
     if (key === "podcast") {
       return "<p>" + esc(t(d.text)) + "</p>" +
-        '<iframe src="' + esc(d.embed) + '" height="420" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="' + esc(t(d.title)) + '"></iframe>' +
+        '<iframe src="' + esc(d.embed) + '" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="' + esc(t(d.title)) + '"></iframe>' +
         '<div class="panel-links">' + ext(d.link, esc(t(UI.openSpotify)) + " ↗") + "</div>";
     }
     var viewer = "https://docs.google.com/viewer?embedded=true&url=" + encodeURIComponent(d.pdf);
